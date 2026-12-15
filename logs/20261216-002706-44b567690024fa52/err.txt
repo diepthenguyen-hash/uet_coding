@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-hpjhdcce\main.py", line 8
+    for _in range(n):
+            ^^^^^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ffyj1_94\main.py", line 8
+    for _in range(n):
+            ^^^^^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wp71727k\main.py", line 8
+    for _in range(n):
+            ^^^^^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-hp4owabg\main.py", line 8
+    for _in range(n):
+            ^^^^^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-pv4t298n\main.py", line 8
+    for _in range(n):
+            ^^^^^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-z1rd2tsm\main.py", line 8
+    for _in range(n):
+            ^^^^^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-5gfbb2bz\main.py", line 8
+    for _in range(n):
+            ^^^^^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-akz6grf4\main.py", line 8
+    for _in range(n):
+            ^^^^^
+SyntaxError: invalid syntax
+=== #9 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2wclvoaa\main.py", line 8
+    for _in range(n):
+            ^^^^^
+SyntaxError: invalid syntax
+=== #10 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-rlcclec_\main.py", line 8
+    for _in range(n):
+            ^^^^^
+SyntaxError: invalid syntax
