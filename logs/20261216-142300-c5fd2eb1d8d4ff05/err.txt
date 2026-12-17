@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-p079_b4v\main.py", line 5
+    if a[x]=target:
+       ^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-3n_yyc9s\main.py", line 5
+    if a[x]=target:
+       ^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qip66whp\main.py", line 5
+    if a[x]=target:
+       ^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-q87h_jio\main.py", line 5
+    if a[x]=target:
+       ^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wscwpmke\main.py", line 5
+    if a[x]=target:
+       ^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
