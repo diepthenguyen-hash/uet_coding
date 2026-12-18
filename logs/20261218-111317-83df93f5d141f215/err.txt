@@ -1,0 +1,42 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-87k4ye26\main.py", line 6, in <module>
+    while bo>0 and kq and kq[-1]<i:
+                   ^^
+NameError: name 'kq' is not defined. Did you mean: 'k'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vwbiga0n\main.py", line 6, in <module>
+    while bo>0 and kq and kq[-1]<i:
+                   ^^
+NameError: name 'kq' is not defined. Did you mean: 'k'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4u7ia4ob\main.py", line 6, in <module>
+    while bo>0 and kq and kq[-1]<i:
+                   ^^
+NameError: name 'kq' is not defined. Did you mean: 'k'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-a0_nk0w9\main.py", line 6, in <module>
+    while bo>0 and kq and kq[-1]<i:
+                   ^^
+NameError: name 'kq' is not defined. Did you mean: 'k'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-yhdnh5ah\main.py", line 6, in <module>
+    while bo>0 and kq and kq[-1]<i:
+                   ^^
+NameError: name 'kq' is not defined. Did you mean: 'k'?
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-69jwkph4\main.py", line 6, in <module>
+    while bo>0 and kq and kq[-1]<i:
+                   ^^
+NameError: name 'kq' is not defined. Did you mean: 'k'?
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2uz4m2ew\main.py", line 6, in <module>
+    while bo>0 and kq and kq[-1]<i:
+                   ^^
+NameError: name 'kq' is not defined. Did you mean: 'k'?

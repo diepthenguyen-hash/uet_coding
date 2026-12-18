@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-lgpfv54j\main.py", line 10
+    if a[i]==7]
+              ^
+SyntaxError: unmatched ']'
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jq7kp6zx\main.py", line 10
+    if a[i]==7]
+              ^
+SyntaxError: unmatched ']'
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-uszt568u\main.py", line 10
+    if a[i]==7]
+              ^
+SyntaxError: unmatched ']'
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-kqr7xos5\main.py", line 10
+    if a[i]==7]
+              ^
+SyntaxError: unmatched ']'
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4tci0o0f\main.py", line 10
+    if a[i]==7]
+              ^
+SyntaxError: unmatched ']'

@@ -1,0 +1,26 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-5aez9qsd\main.py", line 2, in <module>
+    n=int(input())
+ValueError: invalid literal for int() with base 10: '7 10 -2 12 -1 '
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-hv67h7ww\main.py", line 2, in <module>
+    n=int(input())
+ValueError: invalid literal for int() with base 10: '-12 -5 -4 -12 -14 5 10 -8 4 -3 '
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vgwd_npe\main.py", line 2, in <module>
+    n=int(input())
+ValueError: invalid literal for int() with base 10: '0 4 8 2 4 8 6 1 3 2 8 5 1 6 5 4 7 7 2 0'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9_w7l9vi\main.py", line 2, in <module>
+    n=int(input())
+ValueError: invalid literal for int() with base 10: '7 8 2 5 7 2 4 9 9 6 3 7 9 3 7 5 8 2 0 8 1 0 2 7 9 2 4 0 4 8 '
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-a8fny95h\main.py", line 2, in <module>
+    n=int(input())
+          ~~~~~^^
+EOFError: EOF when reading a line

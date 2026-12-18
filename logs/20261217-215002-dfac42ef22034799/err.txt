@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-dioltvr0\main.py", line 8
+    if d[i]+1>d[j]
+                  ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_lurfcd9\main.py", line 8
+    if d[i]+1>d[j]
+                  ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_3pk7bjv\main.py", line 8
+    if d[i]+1>d[j]
+                  ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ykx4l313\main.py", line 8
+    if d[i]+1>d[j]
+                  ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-581atwu4\main.py", line 8
+    if d[i]+1>d[j]
+                  ^
+SyntaxError: expected ':'

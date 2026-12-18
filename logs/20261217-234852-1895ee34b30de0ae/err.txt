@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-hd2c8gia\main.py", line 3, in <module>
+    print(s.count(b))
+          ^
+NameError: name 's' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-mx78o8bp\main.py", line 3, in <module>
+    print(s.count(b))
+          ^
+NameError: name 's' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7vlu2cq3\main.py", line 3, in <module>
+    print(s.count(b))
+          ^
+NameError: name 's' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-q3z5cym3\main.py", line 3, in <module>
+    print(s.count(b))
+          ^
+NameError: name 's' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-uq98jbil\main.py", line 3, in <module>
+    print(s.count(b))
+          ^
+NameError: name 's' is not defined

@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6f52e2nv\main.py", line 11, in <module>
+    print(do_dai(nums))
+          ~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6f52e2nv\main.py", line 3, in do_dai
+    d=[1]*n
+          ^
+UnboundLocalError: cannot access local variable 'n' where it is not associated with a value
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-yb2uxl7x\main.py", line 11, in <module>
+    print(do_dai(nums))
+          ~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-yb2uxl7x\main.py", line 3, in do_dai
+    d=[1]*n
+          ^
+UnboundLocalError: cannot access local variable 'n' where it is not associated with a value
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_ee_no9m\main.py", line 11, in <module>
+    print(do_dai(nums))
+          ~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_ee_no9m\main.py", line 3, in do_dai
+    d=[1]*n
+          ^
+UnboundLocalError: cannot access local variable 'n' where it is not associated with a value
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-gpc1i99a\main.py", line 11, in <module>
+    print(do_dai(nums))
+          ~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-gpc1i99a\main.py", line 3, in do_dai
+    d=[1]*n
+          ^
+UnboundLocalError: cannot access local variable 'n' where it is not associated with a value
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-u0o6jz8j\main.py", line 11, in <module>
+    print(do_dai(nums))
+          ~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-u0o6jz8j\main.py", line 3, in do_dai
+    d=[1]*n
+          ^
+UnboundLocalError: cannot access local variable 'n' where it is not associated with a value

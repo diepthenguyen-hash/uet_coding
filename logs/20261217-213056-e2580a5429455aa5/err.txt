@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-inv4og5m\main.py", line 1, in <module>
+    nums=list(map(int, input().strip([]).split(',')))
+                       ~~~~~~~~~~~~~^^^^
+TypeError: strip arg must be None or str
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-828jjui_\main.py", line 1, in <module>
+    nums=list(map(int, input().strip([]).split(',')))
+                       ~~~~~~~~~~~~~^^^^
+TypeError: strip arg must be None or str
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-95e8dsx2\main.py", line 1, in <module>
+    nums=list(map(int, input().strip([]).split(',')))
+                       ~~~~~~~~~~~~~^^^^
+TypeError: strip arg must be None or str
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-zsk1jcby\main.py", line 1, in <module>
+    nums=list(map(int, input().strip([]).split(',')))
+                       ~~~~~~~~~~~~~^^^^
+TypeError: strip arg must be None or str
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jvb73c4a\main.py", line 1, in <module>
+    nums=list(map(int, input().strip([]).split(',')))
+                       ~~~~~~~~~~~~~^^^^
+TypeError: strip arg must be None or str

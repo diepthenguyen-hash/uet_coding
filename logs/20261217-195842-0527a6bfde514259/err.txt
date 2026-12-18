@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-o3_j2f4x\main.py", line 8
+    for i in n:
+    ^^^
+IndentationError: expected an indented block after function definition on line 5
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-orixg5rd\main.py", line 8
+    for i in n:
+    ^^^
+IndentationError: expected an indented block after function definition on line 5
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2wszw8vz\main.py", line 8
+    for i in n:
+    ^^^
+IndentationError: expected an indented block after function definition on line 5
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-x7esj_xt\main.py", line 8
+    for i in n:
+    ^^^
+IndentationError: expected an indented block after function definition on line 5
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vz62zn_r\main.py", line 8
+    for i in n:
+    ^^^
+IndentationError: expected an indented block after function definition on line 5

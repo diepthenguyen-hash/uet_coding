@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-k91elco2\main.py", line 12, in <module>
+    print(count_occurrences(arr, x))
+          ~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-k91elco2\main.py", line 11, in count_occurrences
+    return T
+           ^
+UnboundLocalError: cannot access local variable 'T' where it is not associated with a value
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-h0iann0o\main.py", line 12, in <module>
+    print(count_occurrences(arr, x))
+          ~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-h0iann0o\main.py", line 10, in count_occurrences
+    T+=1
+    ^
+UnboundLocalError: cannot access local variable 'T' where it is not associated with a value
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jdulw4zu\main.py", line 12, in <module>
+    print(count_occurrences(arr, x))
+          ~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jdulw4zu\main.py", line 10, in count_occurrences
+    T+=1
+    ^
+UnboundLocalError: cannot access local variable 'T' where it is not associated with a value
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-mi_33cb7\main.py", line 12, in <module>
+    print(count_occurrences(arr, x))
+          ~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-mi_33cb7\main.py", line 10, in count_occurrences
+    T+=1
+    ^
+UnboundLocalError: cannot access local variable 'T' where it is not associated with a value
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-g63fy1pm\main.py", line 12, in <module>
+    print(count_occurrences(arr, x))
+          ~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-g63fy1pm\main.py", line 10, in count_occurrences
+    T+=1
+    ^
+UnboundLocalError: cannot access local variable 'T' where it is not associated with a value
