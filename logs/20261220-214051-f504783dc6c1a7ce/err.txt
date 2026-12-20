@@ -1,0 +1,66 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2urwfd9v\main.py", line 4, in <module>
+    for i in range(N-m+1):
+                     ^
+NameError: name 'm' is not defined. Did you mean: 'M'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6j3nk_vf\main.py", line 4, in <module>
+    for i in range(N-m+1):
+                     ^
+NameError: name 'm' is not defined. Did you mean: 'M'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-squ_3hf3\main.py", line 4, in <module>
+    for i in range(N-m+1):
+                     ^
+NameError: name 'm' is not defined. Did you mean: 'M'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ajqszrxr\main.py", line 4, in <module>
+    for i in range(N-m+1):
+                     ^
+NameError: name 'm' is not defined. Did you mean: 'M'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-d0xi1gyi\main.py", line 4, in <module>
+    for i in range(N-m+1):
+                     ^
+NameError: name 'm' is not defined. Did you mean: 'M'?
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-yqwlhw6y\main.py", line 4, in <module>
+    for i in range(N-m+1):
+                     ^
+NameError: name 'm' is not defined. Did you mean: 'M'?
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-w7zgq2ja\main.py", line 4, in <module>
+    for i in range(N-m+1):
+                     ^
+NameError: name 'm' is not defined. Did you mean: 'M'?
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-j56deajl\main.py", line 4, in <module>
+    for i in range(N-m+1):
+                     ^
+NameError: name 'm' is not defined. Did you mean: 'M'?
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-916zuydi\main.py", line 4, in <module>
+    for i in range(N-m+1):
+                     ^
+NameError: name 'm' is not defined. Did you mean: 'M'?
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8z2fxxd_\main.py", line 4, in <module>
+    for i in range(N-m+1):
+                     ^
+NameError: name 'm' is not defined. Did you mean: 'M'?
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-c547fvxp\main.py", line 4, in <module>
+    for i in range(N-m+1):
+                     ^
+NameError: name 'm' is not defined. Did you mean: 'M'?

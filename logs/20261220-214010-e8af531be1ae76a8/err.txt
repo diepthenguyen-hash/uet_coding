@@ -1,0 +1,55 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-y8ku6b3e\main.py", line 5
+    res.append(min(a[i:i=M]))
+                        ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qlvkine5\main.py", line 5
+    res.append(min(a[i:i=M]))
+                        ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-g_s0ml5f\main.py", line 5
+    res.append(min(a[i:i=M]))
+                        ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-p_rju2ey\main.py", line 5
+    res.append(min(a[i:i=M]))
+                        ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-p15t5fxa\main.py", line 5
+    res.append(min(a[i:i=M]))
+                        ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-p8bq5837\main.py", line 5
+    res.append(min(a[i:i=M]))
+                        ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-pb3v8cqx\main.py", line 5
+    res.append(min(a[i:i=M]))
+                        ^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7llrnoxy\main.py", line 5
+    res.append(min(a[i:i=M]))
+                        ^
+SyntaxError: invalid syntax
+=== #9 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-u65cw817\main.py", line 5
+    res.append(min(a[i:i=M]))
+                        ^
+SyntaxError: invalid syntax
+=== #10 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-oht8q2xf\main.py", line 5
+    res.append(min(a[i:i=M]))
+                        ^
+SyntaxError: invalid syntax
+=== #11 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ae208pny\main.py", line 5
+    res.append(min(a[i:i=M]))
+                        ^
+SyntaxError: invalid syntax

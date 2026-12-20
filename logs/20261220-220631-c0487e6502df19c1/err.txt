@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-798_yxu3\main.py", line 10
+    print(str(process_scores(data)).replace("'", '"))
+                                                 ^
+SyntaxError: unterminated string literal (detected at line 10)
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ocmsiin9\main.py", line 10
+    print(str(process_scores(data)).replace("'", '"))
+                                                 ^
+SyntaxError: unterminated string literal (detected at line 10)
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-q_try41m\main.py", line 10
+    print(str(process_scores(data)).replace("'", '"))
+                                                 ^
+SyntaxError: unterminated string literal (detected at line 10)
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-rx6ne4lq\main.py", line 10
+    print(str(process_scores(data)).replace("'", '"))
+                                                 ^
+SyntaxError: unterminated string literal (detected at line 10)
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-g3zr5b2x\main.py", line 10
+    print(str(process_scores(data)).replace("'", '"))
+                                                 ^
+SyntaxError: unterminated string literal (detected at line 10)

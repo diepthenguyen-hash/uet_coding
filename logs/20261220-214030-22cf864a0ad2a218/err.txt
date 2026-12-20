@@ -1,0 +1,66 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-b3k_n5hn\main.py", line 2, in <module>
+    a= list(map9int, input().split())
+            ^^^^^^^
+NameError: name 'map9int' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-au_v9itr\main.py", line 2, in <module>
+    a= list(map9int, input().split())
+            ^^^^^^^
+NameError: name 'map9int' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ueerhfwt\main.py", line 2, in <module>
+    a= list(map9int, input().split())
+            ^^^^^^^
+NameError: name 'map9int' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2ucjvkgm\main.py", line 2, in <module>
+    a= list(map9int, input().split())
+            ^^^^^^^
+NameError: name 'map9int' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-f345xsj8\main.py", line 2, in <module>
+    a= list(map9int, input().split())
+            ^^^^^^^
+NameError: name 'map9int' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1zpxjo8f\main.py", line 2, in <module>
+    a= list(map9int, input().split())
+            ^^^^^^^
+NameError: name 'map9int' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qltuwro4\main.py", line 2, in <module>
+    a= list(map9int, input().split())
+            ^^^^^^^
+NameError: name 'map9int' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9okn11gp\main.py", line 2, in <module>
+    a= list(map9int, input().split())
+            ^^^^^^^
+NameError: name 'map9int' is not defined
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ka2ktqhq\main.py", line 2, in <module>
+    a= list(map9int, input().split())
+            ^^^^^^^
+NameError: name 'map9int' is not defined
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ewlbeola\main.py", line 2, in <module>
+    a= list(map9int, input().split())
+            ^^^^^^^
+NameError: name 'map9int' is not defined
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-b1kobely\main.py", line 2, in <module>
+    a= list(map9int, input().split())
+            ^^^^^^^
+NameError: name 'map9int' is not defined

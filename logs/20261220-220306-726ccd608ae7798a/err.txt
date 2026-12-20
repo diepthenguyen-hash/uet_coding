@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-731t8byr\main.py", line 8
+    return (avg, above)
+    ^^^^^^^^^^^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-v4kjo2kp\main.py", line 8
+    return (avg, above)
+    ^^^^^^^^^^^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-15k5x3fk\main.py", line 8
+    return (avg, above)
+    ^^^^^^^^^^^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-gt38uult\main.py", line 8
+    return (avg, above)
+    ^^^^^^^^^^^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-66oxosgz\main.py", line 8
+    return (avg, above)
+    ^^^^^^^^^^^^^^^^^^^
+SyntaxError: 'return' outside function
