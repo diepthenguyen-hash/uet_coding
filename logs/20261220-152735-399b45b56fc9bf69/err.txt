@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-0cxq2zpb\main.py", line 2
+    def is(x):
+        ^^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1vg_vqmd\main.py", line 2
+    def is(x):
+        ^^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jy856ka6\main.py", line 2
+    def is(x):
+        ^^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6phdursm\main.py", line 2
+    def is(x):
+        ^^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-v36wyn_a\main.py", line 2
+    def is(x):
+        ^^
+SyntaxError: invalid syntax

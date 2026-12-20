@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-82i2hgr0\main.py", line 13, in <module>
+    kq.append(le())
+              ~~^^
+TypeError: 'list' object is not callable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-e5rz5384\main.py", line 13, in <module>
+    kq.append(le())
+              ~~^^
+TypeError: 'list' object is not callable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-fid7enpi\main.py", line 13, in <module>
+    kq.append(le())
+              ~~^^
+TypeError: 'list' object is not callable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-n1_mmvkp\main.py", line 13, in <module>
+    kq.append(le())
+              ~~^^
+TypeError: 'list' object is not callable
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-f7l8wl5k\main.py", line 13, in <module>
+    kq.append(le())
+              ~~^^
+TypeError: 'list' object is not callable

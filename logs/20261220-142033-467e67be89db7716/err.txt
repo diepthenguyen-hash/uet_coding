@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-hmn8lqtb\main.py", line 7, in <module>
+    ttn=sum(ntt[:T-1]+N)
+            ~~~~~~~~~^~
+TypeError: can only concatenate list (not "int") to list
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-zgf7o6kd\main.py", line 7, in <module>
+    ttn=sum(ntt[:T-1]+N)
+            ~~~~~~~~~^~
+TypeError: can only concatenate list (not "int") to list
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-z4l1plci\main.py", line 7, in <module>
+    ttn=sum(ntt[:T-1]+N)
+            ~~~~~~~~~^~
+TypeError: can only concatenate list (not "int") to list
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_p5flrat\main.py", line 7, in <module>
+    ttn=sum(ntt[:T-1]+N)
+            ~~~~~~~~~^~
+TypeError: can only concatenate list (not "int") to list

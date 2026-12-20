@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-72zmy80g\main.py", line 12, in <module>
+    print(max_subarray_mod(nums, m))
+          ~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-72zmy80g\main.py", line 7, in max_subarray_mod
+    t+=num[j]
+       ^^^
+NameError: name 'num' is not defined. Did you mean: 'nums'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8lsoadf4\main.py", line 12, in <module>
+    print(max_subarray_mod(nums, m))
+          ~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8lsoadf4\main.py", line 7, in max_subarray_mod
+    t+=num[j]
+       ^^^
+NameError: name 'num' is not defined. Did you mean: 'nums'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-motgjrbj\main.py", line 12, in <module>
+    print(max_subarray_mod(nums, m))
+          ~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-motgjrbj\main.py", line 7, in max_subarray_mod
+    t+=num[j]
+       ^^^
+NameError: name 'num' is not defined. Did you mean: 'nums'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-cazpgbjx\main.py", line 12, in <module>
+    print(max_subarray_mod(nums, m))
+          ~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-cazpgbjx\main.py", line 7, in max_subarray_mod
+    t+=num[j]
+       ^^^
+NameError: name 'num' is not defined. Did you mean: 'nums'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-52tdniea\main.py", line 12, in <module>
+    print(max_subarray_mod(nums, m))
+          ~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-52tdniea\main.py", line 7, in max_subarray_mod
+    t+=num[j]
+       ^^^
+NameError: name 'num' is not defined. Did you mean: 'nums'?

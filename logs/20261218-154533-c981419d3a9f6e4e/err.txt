@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vjla88xt\main.py", line 9
+    t.append(T)  
+                 ^
+IndentationError: unindent does not match any outer indentation level
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-642m3fqo\main.py", line 9
+    t.append(T)  
+                 ^
+IndentationError: unindent does not match any outer indentation level
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-tuj_wr9n\main.py", line 9
+    t.append(T)  
+                 ^
+IndentationError: unindent does not match any outer indentation level
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-sbkggppj\main.py", line 9
+    t.append(T)  
+                 ^
+IndentationError: unindent does not match any outer indentation level
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-j23jwhq5\main.py", line 9
+    t.append(T)  
+                 ^
+IndentationError: unindent does not match any outer indentation level

@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_s99hhkd\main.py", line 10, in <module>
+    print(max_subarray_mod(nums, m))
+                           ^^^^
+NameError: name 'nums' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-yvz77zb3\main.py", line 10, in <module>
+    print(max_subarray_mod(nums, m))
+                           ^^^^
+NameError: name 'nums' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1lsywa4s\main.py", line 10, in <module>
+    print(max_subarray_mod(nums, m))
+                           ^^^^
+NameError: name 'nums' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-xmngamob\main.py", line 10, in <module>
+    print(max_subarray_mod(nums, m))
+                           ^^^^
+NameError: name 'nums' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7n5xvrcf\main.py", line 10, in <module>
+    print(max_subarray_mod(nums, m))
+                           ^^^^
+NameError: name 'nums' is not defined

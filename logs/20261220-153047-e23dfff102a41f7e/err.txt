@@ -1,0 +1,100 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ufpwnfc8\main.py", line 12
+    if is(i):
+       ^^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vj87vrtt\main.py", line 12
+    if is(i):
+       ^^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-bpiwm3it\main.py", line 12
+    if is(i):
+       ^^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-k5bjuzt3\main.py", line 12
+    if is(i):
+       ^^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ip76go_g\main.py", line 12
+    if is(i):
+       ^^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qzhsf4wa\main.py", line 12
+    if is(i):
+       ^^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-xmz8m7jp\main.py", line 12
+    if is(i):
+       ^^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1o4e4ibs\main.py", line 12
+    if is(i):
+       ^^
+SyntaxError: invalid syntax
+=== #9 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-e6jvem42\main.py", line 12
+    if is(i):
+       ^^
+SyntaxError: invalid syntax
+=== #10 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ds955qu4\main.py", line 12
+    if is(i):
+       ^^
+SyntaxError: invalid syntax
+=== #11 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-p6yx544o\main.py", line 12
+    if is(i):
+       ^^
+SyntaxError: invalid syntax
+=== #12 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qkgtejzr\main.py", line 12
+    if is(i):
+       ^^
+SyntaxError: invalid syntax
+=== #13 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7yycm_3z\main.py", line 12
+    if is(i):
+       ^^
+SyntaxError: invalid syntax
+=== #14 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-77hm6a2g\main.py", line 12
+    if is(i):
+       ^^
+SyntaxError: invalid syntax
+=== #15 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-hq04xk6o\main.py", line 12
+    if is(i):
+       ^^
+SyntaxError: invalid syntax
+=== #16 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-frs3wsta\main.py", line 12
+    if is(i):
+       ^^
+SyntaxError: invalid syntax
+=== #17 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-__u1m6ro\main.py", line 12
+    if is(i):
+       ^^
+SyntaxError: invalid syntax
+=== #18 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-h1vtmpsx\main.py", line 12
+    if is(i):
+       ^^
+SyntaxError: invalid syntax
+=== #19 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-m923kfi4\main.py", line 12
+    if is(i):
+       ^^
+SyntaxError: invalid syntax
+=== #20 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ni6ziq02\main.py", line 12
+    if is(i):
+       ^^
+SyntaxError: invalid syntax

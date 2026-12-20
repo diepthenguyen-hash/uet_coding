@@ -1,0 +1,32 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-n2geylb9\main.py", line 1, in <module>
+    a= eval(input().strip("[]"))
+  File "<string>", line 1
+    1, 2, 3], [5, 4], [6, 7, 8, 9
+           ^
+SyntaxError: unmatched ']'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8ptx9ulk\main.py", line 1, in <module>
+    a= eval(input().strip("[]"))
+  File "<string>", line 1
+    1], [2, 3], [4, 5, 6], [7, 8
+     ^
+SyntaxError: unmatched ']'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-kr01p23h\main.py", line 1, in <module>
+    a= eval(input().strip("[]"))
+  File "<string>", line 1
+    10, 20], [30], [40, 50, 60], [70, 80, 90, 100
+          ^
+SyntaxError: unmatched ']'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-5hja5_t8\main.py", line 1, in <module>
+    a= eval(input().strip("[]"))
+  File "<string>", line 1
+    1, 2], [], [3, 4, 5], [], [6
+        ^
+SyntaxError: unmatched ']'
