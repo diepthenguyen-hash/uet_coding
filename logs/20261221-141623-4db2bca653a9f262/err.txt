@@ -1,0 +1,90 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1dr761ax\main.py", line 12, in <module>
+    print(nsnd())
+          ~~~~^^
+TypeError: nsnd() missing 1 required positional argument: 'x'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qrvlq91_\main.py", line 12, in <module>
+    print(nsnd())
+          ~~~~^^
+TypeError: nsnd() missing 1 required positional argument: 'x'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-m62_f5di\main.py", line 12, in <module>
+    print(nsnd())
+          ~~~~^^
+TypeError: nsnd() missing 1 required positional argument: 'x'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-5ta9e1rm\main.py", line 12, in <module>
+    print(nsnd())
+          ~~~~^^
+TypeError: nsnd() missing 1 required positional argument: 'x'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-0t5p7eaz\main.py", line 12, in <module>
+    print(nsnd())
+          ~~~~^^
+TypeError: nsnd() missing 1 required positional argument: 'x'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-e_9p55b9\main.py", line 12, in <module>
+    print(nsnd())
+          ~~~~^^
+TypeError: nsnd() missing 1 required positional argument: 'x'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ekbk7ow0\main.py", line 12, in <module>
+    print(nsnd())
+          ~~~~^^
+TypeError: nsnd() missing 1 required positional argument: 'x'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-uon8q46w\main.py", line 12, in <module>
+    print(nsnd())
+          ~~~~^^
+TypeError: nsnd() missing 1 required positional argument: 'x'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-85kypidq\main.py", line 12, in <module>
+    print(nsnd())
+          ~~~~^^
+TypeError: nsnd() missing 1 required positional argument: 'x'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-sn8j1vhm\main.py", line 12, in <module>
+    print(nsnd())
+          ~~~~^^
+TypeError: nsnd() missing 1 required positional argument: 'x'
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-3d2mbbpj\main.py", line 12, in <module>
+    print(nsnd())
+          ~~~~^^
+TypeError: nsnd() missing 1 required positional argument: 'x'
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-xhtqhzp9\main.py", line 12, in <module>
+    print(nsnd())
+          ~~~~^^
+TypeError: nsnd() missing 1 required positional argument: 'x'
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-gflrt7ut\main.py", line 12, in <module>
+    print(nsnd())
+          ~~~~^^
+TypeError: nsnd() missing 1 required positional argument: 'x'
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-v_yl1le8\main.py", line 12, in <module>
+    print(nsnd())
+          ~~~~^^
+TypeError: nsnd() missing 1 required positional argument: 'x'
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-rf_ydkns\main.py", line 12, in <module>
+    print(nsnd())
+          ~~~~^^
+TypeError: nsnd() missing 1 required positional argument: 'x'

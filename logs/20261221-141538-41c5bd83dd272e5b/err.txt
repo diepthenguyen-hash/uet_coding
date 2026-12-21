@@ -1,0 +1,75 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ebdus0ps\main.py", line 3, in <module>
+    x=int(input)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'builtin_function_or_method'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1kbvmkw_\main.py", line 3, in <module>
+    x=int(input)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'builtin_function_or_method'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-l7s7p572\main.py", line 3, in <module>
+    x=int(input)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'builtin_function_or_method'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-0mlpwpv8\main.py", line 3, in <module>
+    x=int(input)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'builtin_function_or_method'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ev22jn4a\main.py", line 3, in <module>
+    x=int(input)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'builtin_function_or_method'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-19d0xfjd\main.py", line 3, in <module>
+    x=int(input)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'builtin_function_or_method'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-u38zs12m\main.py", line 3, in <module>
+    x=int(input)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'builtin_function_or_method'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-hczgimpb\main.py", line 3, in <module>
+    x=int(input)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'builtin_function_or_method'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jfybj7oh\main.py", line 3, in <module>
+    x=int(input)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'builtin_function_or_method'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-mdg18bgm\main.py", line 3, in <module>
+    x=int(input)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'builtin_function_or_method'
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-t4zcabz9\main.py", line 3, in <module>
+    x=int(input)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'builtin_function_or_method'
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-biah1owx\main.py", line 3, in <module>
+    x=int(input)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'builtin_function_or_method'
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_gey55oi\main.py", line 3, in <module>
+    x=int(input)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'builtin_function_or_method'
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-eytd7na8\main.py", line 3, in <module>
+    x=int(input)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'builtin_function_or_method'
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4rkh4mqo\main.py", line 3, in <module>
+    x=int(input)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'builtin_function_or_method'

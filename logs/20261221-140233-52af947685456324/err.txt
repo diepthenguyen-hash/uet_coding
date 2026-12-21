@@ -1,0 +1,12 @@
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-42soezjc\main.py", line 12, in <module>
+    print("Nghiem x =" f"{F:.2f}")
+                          ^
+NameError: name 'F' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4gwbrpqw\main.py", line 12, in <module>
+    print("Nghiem x =" f"{F:.2f}")
+                          ^
+NameError: name 'F' is not defined

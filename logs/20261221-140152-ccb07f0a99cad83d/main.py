@@ -1,0 +1,15 @@
+a, b, c=map(float, input().split())
+if a==0:
+   if b==0:
+      if c!=0:
+         print("Vo nghiem")
+      else:
+         print("Vo so nghiem")
+   else:
+      X=-c/b
+      print("Nghiem x =" f"{F:.2f}") 
+else:
+   delta=b**2-4*a*c
+   X1=(-b+delta**0.5)/2*a
+   X2=(-b+delta**0.5)/2*a
+   print(f"Nghiem x1 = {X1},x2 = {X2}")

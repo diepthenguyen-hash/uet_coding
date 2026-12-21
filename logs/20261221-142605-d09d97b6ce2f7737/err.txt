@@ -1,0 +1,72 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qrys79rn\main.py", line 9, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qrys79rn\main.py", line 3, in classifyNumber
+    for i in range(2,n/2):
+             ~~~~~^^^^^^^
+TypeError: 'float' object cannot be interpreted as an integer
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-bd32d9qr\main.py", line 9, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-bd32d9qr\main.py", line 3, in classifyNumber
+    for i in range(2,n/2):
+             ~~~~~^^^^^^^
+TypeError: 'float' object cannot be interpreted as an integer
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1_xc12w6\main.py", line 9, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1_xc12w6\main.py", line 3, in classifyNumber
+    for i in range(2,n/2):
+             ~~~~~^^^^^^^
+TypeError: 'float' object cannot be interpreted as an integer
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-llkbd44o\main.py", line 9, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-llkbd44o\main.py", line 3, in classifyNumber
+    for i in range(2,n/2):
+             ~~~~~^^^^^^^
+TypeError: 'float' object cannot be interpreted as an integer
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-kl1gssxu\main.py", line 9, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-kl1gssxu\main.py", line 3, in classifyNumber
+    for i in range(2,n/2):
+             ~~~~~^^^^^^^
+TypeError: 'float' object cannot be interpreted as an integer
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-kfsjvlhb\main.py", line 9, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-kfsjvlhb\main.py", line 3, in classifyNumber
+    for i in range(2,n/2):
+             ~~~~~^^^^^^^
+TypeError: 'float' object cannot be interpreted as an integer
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-aloskd2l\main.py", line 9, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-aloskd2l\main.py", line 3, in classifyNumber
+    for i in range(2,n/2):
+             ~~~~~^^^^^^^
+TypeError: 'float' object cannot be interpreted as an integer
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-z3ly11a2\main.py", line 9, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-z3ly11a2\main.py", line 3, in classifyNumber
+    for i in range(2,n/2):
+             ~~~~~^^^^^^^
+TypeError: 'float' object cannot be interpreted as an integer

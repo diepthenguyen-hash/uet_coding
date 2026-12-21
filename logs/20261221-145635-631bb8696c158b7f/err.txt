@@ -1,0 +1,70 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_hosencf\main.py", line 2
+    if len(a)=len(b) and len(set(a))=len(set(b))=len(set(a,b))
+       ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-siy4mjcv\main.py", line 2
+    if len(a)=len(b) and len(set(a))=len(set(b))=len(set(a,b))
+       ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-imar9h1o\main.py", line 2
+    if len(a)=len(b) and len(set(a))=len(set(b))=len(set(a,b))
+       ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-5n89gg91\main.py", line 2
+    if len(a)=len(b) and len(set(a))=len(set(b))=len(set(a,b))
+       ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-tagiyfju\main.py", line 2
+    if len(a)=len(b) and len(set(a))=len(set(b))=len(set(a,b))
+       ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-uoe119d2\main.py", line 2
+    if len(a)=len(b) and len(set(a))=len(set(b))=len(set(a,b))
+       ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #7 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ut1n075o\main.py", line 2
+    if len(a)=len(b) and len(set(a))=len(set(b))=len(set(a,b))
+       ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #8 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-3ly65us1\main.py", line 2
+    if len(a)=len(b) and len(set(a))=len(set(b))=len(set(a,b))
+       ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #9 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-pvzzptbb\main.py", line 2
+    if len(a)=len(b) and len(set(a))=len(set(b))=len(set(a,b))
+       ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #10 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6c_fait_\main.py", line 2
+    if len(a)=len(b) and len(set(a))=len(set(b))=len(set(a,b))
+       ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #11 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2orietcg\main.py", line 2
+    if len(a)=len(b) and len(set(a))=len(set(b))=len(set(a,b))
+       ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #12 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-731m7aaq\main.py", line 2
+    if len(a)=len(b) and len(set(a))=len(set(b))=len(set(a,b))
+       ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #13 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7bznseh9\main.py", line 2
+    if len(a)=len(b) and len(set(a))=len(set(b))=len(set(a,b))
+       ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #14 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-lpxu7h5p\main.py", line 2
+    if len(a)=len(b) and len(set(a))=len(set(b))=len(set(a,b))
+       ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?

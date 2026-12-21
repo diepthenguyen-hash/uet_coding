@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6wydhvkq\main.py", line 17
+    print("Nghiem x1 =", f"{X1:.2f}",,"x2 =",f"{X2:.2f}")
+                                     ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_1xm_83_\main.py", line 17
+    print("Nghiem x1 =", f"{X1:.2f}",,"x2 =",f"{X2:.2f}")
+                                     ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wxhgeuaf\main.py", line 17
+    print("Nghiem x1 =", f"{X1:.2f}",,"x2 =",f"{X2:.2f}")
+                                     ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-li8pzrgw\main.py", line 17
+    print("Nghiem x1 =", f"{X1:.2f}",,"x2 =",f"{X2:.2f}")
+                                     ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-584l1h7p\main.py", line 17
+    print("Nghiem x1 =", f"{X1:.2f}",,"x2 =",f"{X2:.2f}")
+                                     ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-m5aubb57\main.py", line 17
+    print("Nghiem x1 =", f"{X1:.2f}",,"x2 =",f"{X2:.2f}")
+                                     ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-575y4fkz\main.py", line 17
+    print("Nghiem x1 =", f"{X1:.2f}",,"x2 =",f"{X2:.2f}")
+                                     ^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-iuywos34\main.py", line 17
+    print("Nghiem x1 =", f"{X1:.2f}",,"x2 =",f"{X2:.2f}")
+                                     ^
+SyntaxError: invalid syntax
+=== #9 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4e2vjm5c\main.py", line 17
+    print("Nghiem x1 =", f"{X1:.2f}",,"x2 =",f"{X2:.2f}")
+                                     ^
+SyntaxError: invalid syntax
+=== #10 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-w5q57uvi\main.py", line 17
+    print("Nghiem x1 =", f"{X1:.2f}",,"x2 =",f"{X2:.2f}")
+                                     ^
+SyntaxError: invalid syntax

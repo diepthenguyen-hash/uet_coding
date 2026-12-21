@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6ax1zzmq\main.py", line 10
+    print("Nghiem x =" X)
+          ^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-h4nnd5ee\main.py", line 10
+    print("Nghiem x =" X)
+          ^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vs0ohk_p\main.py", line 10
+    print("Nghiem x =" X)
+          ^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-xlyye3a1\main.py", line 10
+    print("Nghiem x =" X)
+          ^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-i_ady8_v\main.py", line 10
+    print("Nghiem x =" X)
+          ^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-65ht5no2\main.py", line 10
+    print("Nghiem x =" X)
+          ^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #7 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-aobcqazp\main.py", line 10
+    print("Nghiem x =" X)
+          ^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #8 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-glpqlu68\main.py", line 10
+    print("Nghiem x =" X)
+          ^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #9 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9zw87grl\main.py", line 10
+    print("Nghiem x =" X)
+          ^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #10 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-30nxzvz0\main.py", line 10
+    print("Nghiem x =" X)
+          ^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?

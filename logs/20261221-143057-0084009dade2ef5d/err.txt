@@ -1,0 +1,40 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-360c8_rv\main.py", line 4
+    for i in range(1,n):
+                        ^
+IndentationError: unindent does not match any outer indentation level
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-y_fj9qjm\main.py", line 4
+    for i in range(1,n):
+                        ^
+IndentationError: unindent does not match any outer indentation level
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-a0lwwipz\main.py", line 4
+    for i in range(1,n):
+                        ^
+IndentationError: unindent does not match any outer indentation level
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wvtaja7n\main.py", line 4
+    for i in range(1,n):
+                        ^
+IndentationError: unindent does not match any outer indentation level
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-57xt8bsg\main.py", line 4
+    for i in range(1,n):
+                        ^
+IndentationError: unindent does not match any outer indentation level
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-37pj6pnd\main.py", line 4
+    for i in range(1,n):
+                        ^
+IndentationError: unindent does not match any outer indentation level
+=== #7 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-rqehiuzn\main.py", line 4
+    for i in range(1,n):
+                        ^
+IndentationError: unindent does not match any outer indentation level
+=== #8 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-zmqlcjx1\main.py", line 4
+    for i in range(1,n):
+                        ^
+IndentationError: unindent does not match any outer indentation level

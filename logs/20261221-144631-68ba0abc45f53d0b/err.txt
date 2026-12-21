@@ -1,0 +1,40 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-nokho21p\main.py", line 8
+    elif S==n:
+    ^^^^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-306ehuj0\main.py", line 8
+    elif S==n:
+    ^^^^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-o_emb28o\main.py", line 8
+    elif S==n:
+    ^^^^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-usojolmz\main.py", line 8
+    elif S==n:
+    ^^^^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-dixq5i9a\main.py", line 8
+    elif S==n:
+    ^^^^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-cu7m7jfr\main.py", line 8
+    elif S==n:
+    ^^^^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-iqa6s8qj\main.py", line 8
+    elif S==n:
+    ^^^^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-xd5v57s9\main.py", line 8
+    elif S==n:
+    ^^^^
+SyntaxError: invalid syntax

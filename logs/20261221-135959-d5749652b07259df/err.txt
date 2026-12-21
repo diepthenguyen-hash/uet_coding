@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-mmya1svf\main.py", line 10
+    print(f"Nghiem x = {X}" 
+         ^
+SyntaxError: '(' was never closed
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ye0isqv5\main.py", line 10
+    print(f"Nghiem x = {X}" 
+         ^
+SyntaxError: '(' was never closed
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-beh9f9ni\main.py", line 10
+    print(f"Nghiem x = {X}" 
+         ^
+SyntaxError: '(' was never closed
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-op478sc3\main.py", line 10
+    print(f"Nghiem x = {X}" 
+         ^
+SyntaxError: '(' was never closed
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-dsxv029i\main.py", line 10
+    print(f"Nghiem x = {X}" 
+         ^
+SyntaxError: '(' was never closed
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-htm1lpcg\main.py", line 10
+    print(f"Nghiem x = {X}" 
+         ^
+SyntaxError: '(' was never closed
+=== #7 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-3o2aj3dy\main.py", line 10
+    print(f"Nghiem x = {X}" 
+         ^
+SyntaxError: '(' was never closed
+=== #8 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_uaucits\main.py", line 10
+    print(f"Nghiem x = {X}" 
+         ^
+SyntaxError: '(' was never closed
+=== #9 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-uxa5b0s0\main.py", line 10
+    print(f"Nghiem x = {X}" 
+         ^
+SyntaxError: '(' was never closed
+=== #10 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_y1mn4rk\main.py", line 10
+    print(f"Nghiem x = {X}" 
+         ^
+SyntaxError: '(' was never closed
